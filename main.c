@@ -23,7 +23,7 @@ int main(void)
 
     printf ("row: %d %d %d", rowSum[0],rowSum[1],rowSum[2]);
 
-    printf ("col: %d %d %d", colSum[0],colSum[1],colSum[2],colSum[3]);
+    printf ("col: %d %d %d %d", colSum[0],colSum[1],colSum[2],colSum[3]);
 
     printf ("sum: %d", total);
     return 0;
